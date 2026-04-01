@@ -1,2 +1,2 @@
 Model,Accuracy,Precision,Recall,F1-Score,AUC-ROC,Best_Params
-Random Forest (Tuned),0.8421052631578947,0.6639344262295082,0.4864864864864865,0.561525129982669,0.8797326738503208,"{'max_depth': 20, 'min_samples_leaf': 4, 'min_samples_split': 10, 'n_estimators': 300}"
+Random Forest (Tuned),0.8294918631683826,0.715153816938853,0.5089189189189189,0.5946628769935259,0.880710021778714,"{'max_depth': 20, 'min_samples_leaf': 4, 'min_samples_split': 10, 'n_estimators': 300}"
